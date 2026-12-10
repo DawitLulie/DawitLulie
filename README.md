@@ -13,10 +13,12 @@
 
 ---
 
+
 <h2 align="left">
-  <font color="#A855F7">Ethiopian Developer Ranking</font>
-  <a href="https://user-badge.committers.top/ethiopia/DawitLulie"><img src="https://user-badge.committers.top/ethiopia/DawitLulie.svg" alt="Ethiopian GitHub Contributor Rank"/></a>
+  <font color="#A855F7">Ethiopian GitHub Contribution Ranking</font>
+  <a href="https://user-badge.committers.top/ethiopia/DawitLulie"><img src="https://user-badge.committers.top/ethiopia/DawitLulie.svg" alt="Ethiopian GitHub Contribution Rank"/></a>
 </h2>
+
 
 
 
