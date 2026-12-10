@@ -13,12 +13,20 @@
 
 
 
-<div align="center">
-  <h3>ETHIOPIA CONTRIBUTOR RANK</h3>
+
+<!-- Ethiopia Contributor Ranking -->
+<h3 align="left">
+  CONTRIBUTION RANKING
+</h3>
+
+<p align="left">
   <a href="https://user-badge.committers.top/ethiopia/DawitLulie">
-    <img src="https://user-badge.committers.top/ethiopia/DawitLulie.svg" alt="Ethiopia Contributor Rank"/>
+    <img src="https://user-badge.committers.top/ethiopia/DawitLulie.svg" alt="Ethiopia Contributor Ranking"/>
   </a>
-</div>
+  <br/>
+  <sub>Building a reputation, one commit at a time.</sub>
+</p>
+
 
 ---
 
