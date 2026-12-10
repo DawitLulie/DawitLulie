@@ -24,11 +24,11 @@
 
 ## About Me
 
-Software Engineering student at **AASTU**, Full-Stack Developer, and Competitive Programmer from Ethiopia.
+Software Engineering student at **AASTU**, focused on **AI/ML, Competitive Programming, and Software Development**.
 
-I enjoy solving challenging algorithmic problems and building scalable web, mobile, and AI-powered applications.
+Enjoy solving challenging algorithmic problems and building scalable web, mobile, and AI-powered applications.
 
-My engineering journey includes experiences and learning communities such as **A2SV, iCog Labs, Gebeta Maps, and INSA**, with interests spanning software engineering, AI/ML, geospatial technology, and DevOps.
+My engineering journey includes experiences and learning communities such as **A2SV, iCog Labs, Gebeta Maps, and INSA**, with interests in **advanced algorithms, LLM training and fine-tuning, RAG-based software, and software architecture**.
 
 <p>
   <img src="https://img.shields.io/badge/Full--Stack-4CAF50?style=for-the-badge&logo=react&logoColor=white"/>
