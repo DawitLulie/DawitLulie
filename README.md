@@ -20,48 +20,6 @@
   </font>
   <a href="https://user-badge.committers.top/ethiopia/DawitLulie"><img src="https://user-badge.committers.top/ethiopia/DawitLulie.svg" alt="Ethiopian GitHub Contribution Ranking"/></a>
 </h1>
-
-
-
-
-
----
-
-## About Me
-
-<p align="center">
-  <b>Software Engineering Student @ AASTU · Ethiopia</b>
-</p>
-
-<p align="center">
-  Interested in building software, solving algorithmic problems, and exploring intelligent and geospatial technologies.
-</p>
-
-<table width="100%">
-  <tr>
-    <td width="33%" valign="top">
-      <b>FOUNDATIONS</b><br><br>
-      Data Structures & Algorithms<br>
-      Competitive Programming
-    </td>
-    <td width="33%" valign="top">
-      <b>ENGINEERING</b><br><br>
-      Full-Stack Development<br>
-      Backend Engineering<br>
-      DevOps
-    </td>
-    <td width="33%" valign="top">
-      <b>INTERESTS</b><br><br>
-      AI & Machine Learning<br>
-      Geospatial Technology
-    </td>
-  </tr>
-</table>
-
-<p align="center">
-  <sub>A2SV · iCog Labs · Gebeta Maps · INSA</sub>
-</p>
-
 ---
 ## About Me
 
