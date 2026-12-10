@@ -1,5 +1,18 @@
-<h1>Rank: [![committers.top badge](https://user-badge.committers.top/ethiopia/DawitLulie.svg)](https://user-badge.committers.top/ethiopia/Dawitlulie)
-</h1>
+
+<h1 align="center">Ethiopia's Top Contributors</h1>
+
+<h3 align="center">
+  Rank
+  <a href="https://user-badge.committers.top/ethiopia/DawitLulie">
+    <img src="https://user-badge.committers.top/ethiopia/DawitLulie.svg" alt="Ethiopia Contributor Ranking" />
+  </a>
+</h3>
+
+<p align="center">
+  <i>One commit at a time. Building, contributing, and climbing the ranks.</i>
+</p>
+
+
 
 <h1 align="left">
   <font size="100" color="#A855F7">
