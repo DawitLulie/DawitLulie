@@ -11,8 +11,7 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=55&duration=4000&pause=1000&center=false&vCenter=true&width=1200&height=60&lines=Software+Engineer;Turning+Creativity+into+Reality;Exploring+AI+%26+ML;Let's+Build+Something+Special!&color=36BCF7)](https://git.io/typing-svg)
 
-
-
+---
 
 <!-- Ethiopia Contributor Ranking -->
 <h3 align="left">
@@ -24,12 +23,9 @@
     <img src="https://user-badge.committers.top/ethiopia/DawitLulie.svg" alt="Ethiopia Contributor Ranking"/>
   </a>
   <br/>
-  <sub>Building a reputation, one commit at a time.</sub>
 </p>
 
-
 ---
-
 ## About Me
 
 I’m **Dawit Lulie**, a Software Engineering student at **AASTU**, Full-Stack Developer, and Competitive Programmer from Ethiopia.
