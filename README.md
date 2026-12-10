@@ -26,46 +26,43 @@
 
 
 ---
-## About
 
-<h3 align="center">Engineering across the stack, from algorithmic foundations to geospatial systems.</h3>
+## About Me
 
-<p align="center"><sub>Software Engineering student at AASTU &nbsp;·&nbsp; Ethiopia</sub></p>
+<p align="center">
+  <b>Software Engineering Student @ AASTU · Ethiopia</b>
+</p>
 
-<table align="center">
+<p align="center">
+  Interested in building software, solving algorithmic problems, and exploring intelligent and geospatial technologies.
+</p>
+
+<table width="100%">
   <tr>
-    <td><sub><b>05</b></sub></td>
-    <td><b>Spatial</b></td>
-    <td>Geospatial Technology</td>
-  </tr>
-  <tr>
-    <td><sub><b>04</b></sub></td>
-    <td><b>Intelligence</b></td>
-    <td>AI / Machine Learning</td>
-  </tr>
-  <tr>
-    <td><sub><b>03</b></sub></td>
-    <td><b>Infrastructure</b></td>
-    <td>Backend Engineering &nbsp;·&nbsp; DevOps</td>
-  </tr>
-  <tr>
-    <td><sub><b>02</b></sub></td>
-    <td><b>Application</b></td>
-    <td>Full-Stack Development</td>
-  </tr>
-  <tr>
-    <td><sub><b>01</b></sub></td>
-    <td><b>Foundations</b></td>
-    <td>Data Structures & Algorithms &nbsp;·&nbsp; Competitive Programming</td>
+    <td width="33%" valign="top">
+      <b>FOUNDATIONS</b><br><br>
+      Data Structures & Algorithms<br>
+      Competitive Programming
+    </td>
+    <td width="33%" valign="top">
+      <b>ENGINEERING</b><br><br>
+      Full-Stack Development<br>
+      Backend Engineering<br>
+      DevOps
+    </td>
+    <td width="33%" valign="top">
+      <b>INTERESTS</b><br><br>
+      AI & Machine Learning<br>
+      Geospatial Technology
+    </td>
   </tr>
 </table>
 
-<p align="center"><sub>Learning and building alongside <b>A2SV</b> &nbsp;·&nbsp; <b>iCog Labs</b> &nbsp;·&nbsp; <b>Gebeta Maps</b> &nbsp;·&nbsp; <b>INSA</b></sub></p>
+<p align="center">
+  <sub>A2SV · iCog Labs · Gebeta Maps · INSA</sub>
+</p>
+
 ---
-
-
-
-
 ## About Me
 
 I’m **Dawit Lulie**, a Software Engineering student at **AASTU**, Full-Stack Developer, and Competitive Programmer from Ethiopia.
