@@ -21,6 +21,7 @@
   <a href="https://user-badge.committers.top/ethiopia/DawitLulie"><img src="https://user-badge.committers.top/ethiopia/DawitLulie.svg" alt="Ethiopian GitHub Contribution Ranking"/></a>
 </h1>
 ---
+
 ## About Me
 
 I’m **Dawit Lulie**, a Software Engineering student at **AASTU**, Full-Stack Developer, and Competitive Programmer from Ethiopia.
