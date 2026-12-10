@@ -13,16 +13,11 @@
 
 ---
 
-<!-- Ethiopian GitHub Contributions -->
-<h3 align="left">
-  <img src="https://img.shields.io/badge/ETHIOPIA-GITHUB_CONTRIBUTOR-222222?style=flat-square&labelColor=222222&color=A855F7" />
-</h3>
+<h2 align="left">
+  ETHIOPIAN GITHUB CONTRIBUTOR
+  <a href="https://user-badge.committers.top/ethiopia/DawitLulie"><img src="https://user-badge.committers.top/ethiopia/DawitLulie.svg" alt="Ethiopian GitHub Rank"/></a>
+</h2>
 
-<p align="left">
-  <a href="https://user-badge.committers.top/ethiopia/DawitLulie">
-    <img src="https://user-badge.committers.top/ethiopia/DawitLulie.svg" alt="Ethiopian GitHub Contributor Ranking"/>
-  </a>
-</p>
 
 ---
 ## About Me
