@@ -26,6 +26,46 @@
 
 
 ---
+## About
+
+<h3 align="center">Engineering across the stack, from algorithmic foundations to geospatial systems.</h3>
+
+<p align="center"><sub>Software Engineering student at AASTU &nbsp;·&nbsp; Ethiopia</sub></p>
+
+<table align="center">
+  <tr>
+    <td><sub><b>05</b></sub></td>
+    <td><b>Spatial</b></td>
+    <td>Geospatial Technology</td>
+  </tr>
+  <tr>
+    <td><sub><b>04</b></sub></td>
+    <td><b>Intelligence</b></td>
+    <td>AI / Machine Learning</td>
+  </tr>
+  <tr>
+    <td><sub><b>03</b></sub></td>
+    <td><b>Infrastructure</b></td>
+    <td>Backend Engineering &nbsp;·&nbsp; DevOps</td>
+  </tr>
+  <tr>
+    <td><sub><b>02</b></sub></td>
+    <td><b>Application</b></td>
+    <td>Full-Stack Development</td>
+  </tr>
+  <tr>
+    <td><sub><b>01</b></sub></td>
+    <td><b>Foundations</b></td>
+    <td>Data Structures & Algorithms &nbsp;·&nbsp; Competitive Programming</td>
+  </tr>
+</table>
+
+<p align="center"><sub>Learning and building alongside <b>A2SV</b> &nbsp;·&nbsp; <b>iCog Labs</b> &nbsp;·&nbsp; <b>Gebeta Maps</b> &nbsp;·&nbsp; <b>INSA</b></sub></p>
+---
+
+
+
+
 ## About Me
 
 I’m **Dawit Lulie**, a Software Engineering student at **AASTU**, Full-Stack Developer, and Competitive Programmer from Ethiopia.
