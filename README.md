@@ -24,7 +24,7 @@
 
 ## About Me
 
-I’m **Dawit Lulie**, a Software Engineering student at **AASTU**, Full-Stack Developer, and Competitive Programmer from Ethiopia.
+Software Engineering student at **AASTU**, Full-Stack Developer, and Competitive Programmer from Ethiopia.
 
 I enjoy solving challenging algorithmic problems and building scalable web, mobile, and AI-powered applications.
 
