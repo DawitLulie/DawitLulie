@@ -1,3 +1,6 @@
+<h1>Rank: [![committers.top badge](https://user-badge.committers.top/ethiopia/DawitLulie.svg)](https://user-badge.committers.top/ethiopia/Dawitlulie)
+</h1>
+
 <h1 align="left">
   <font size="100" color="#A855F7">
      𝐃𝐀𝐖𝐈𝐓 𝐋𝐔𝐋𝐈𝐄 
